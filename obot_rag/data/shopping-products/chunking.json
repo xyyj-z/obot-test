@@ -1,0 +1,6 @@
+{
+  "strategy": "record",
+  "max_chars": 600,
+  "overlap": 0,
+  "record_template": "[{id}] {name} | \uce74\ud14c\uace0\ub9ac: {category} | \uac00\uaca9: {price}\uc6d0 | \uc0c9\uc0c1: {color} | \uc7ac\uace0: {stock}\uac1c | \ud3c9\uc810: {rating} | \ucd94\ucc9c \ub300\uc0c1: {target} | \uc124\uba85: {description}"
+}
